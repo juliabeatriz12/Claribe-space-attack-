@@ -1,6 +1,6 @@
 # CLARIBE: SPACE ATTACK
 
-##Desenvolvedor
+Desenvolvedor
 - Nome: júlia Beatriz da Silva dos Santos e Maria Clara Lima Dourado
 - Turma: 2º Ano TEC - Desenvolvimento de sistemas
 - Instituição: SENAI
@@ -36,8 +36,7 @@ Para começar a jogar, basta fazer o download do arquivo CLARIBE_SPACE_ATTACK.ht
 
 Computador
 | Ação    | Controle |
-|---|---  |
-
+|---|--
 | Mover   | W, A, S, D ou setas |
 | Mirar   | Mouse |
 | Impulso | Espaço |
